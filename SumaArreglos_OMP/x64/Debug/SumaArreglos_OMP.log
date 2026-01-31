@@ -1,0 +1,5 @@
+﻿  SumaArreglos.cpp
+C:\Users\manu\source\repos\SumaArreglos_OMP\SumaArreglos.cpp(19,15): warning C4244: 'argumento': conversión de 'time_t' a 'unsigned int'; posible pérdida de datos
+C:\Users\manu\source\repos\SumaArreglos_OMP\SumaArreglos.cpp(22,23): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\manu\source\repos\SumaArreglos_OMP\SumaArreglos.cpp(23,23): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+  SumaArreglos_OMP.vcxproj -> C:\Users\manu\source\repos\SumaArreglos_OMP\x64\Debug\SumaArreglos_OMP.exe
